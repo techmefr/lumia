@@ -3,7 +3,7 @@
 # installs a fortnight apart did not run the same Miniflux.
 services:
   postgres:
-    image: postgres:18.7-alpine
+    image: postgres:19.0-alpine
     restart: unless-stopped
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U lumia -d lumia"]
@@ -22,7 +22,7 @@ services:
       - internal
 
   redis:
-    image: redis:8.10.3-alpine
+    image: redis:8.12.0-alpine
     restart: unless-stopped
     security_opt:
       - no-new-privileges:true
@@ -35,7 +35,7 @@ services:
       - internal
 
   miniflux-postgres:
-    image: postgres:18.7-alpine
+    image: postgres:19.0-alpine
     restart: unless-stopped
     environment:
       POSTGRES_USER: miniflux
