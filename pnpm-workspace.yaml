@@ -9,6 +9,7 @@ allowBuilds:
   esbuild: true
 
 overrides:
+  cross-spawn@<7.1.0: ">=7.1.0"
   tar@<8.0.0: ">=8.0.0"
   cookie: "^2.0.1"
   devalue: "^5.9.3"
