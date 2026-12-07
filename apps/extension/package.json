@@ -18,8 +18,8 @@
 		"@lumia/ui": "workspace:*",
 		"bits-ui": "^2.21.0",
 		"clsx": "^2.1.1",
-		"tailwind-merge": "^3.7.1",
-		"tailwind-variants": "^4.0.2"
+		"tailwind-merge": "^3.7.3",
+		"tailwind-variants": "^4.1.0"
 	},
 	"devDependencies": {
 		"@sveltejs/vite-plugin-svelte": "^7.3.1",
