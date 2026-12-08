@@ -1,6 +1,9 @@
-FROM python:3.15.2-slim AS base
+FROM python:3.15.2-slim AS build
 
-RUN pip install --no-cache-dir uv==0.12.20
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends gcc libc6-dev \
+    && rm -rf /var/lib/apt/lists/* \
+    && pip install --no-cache-dir uv==0.12.20
 
 WORKDIR /app
 
@@ -9,6 +12,14 @@ RUN uv sync --no-dev --no-install-project
 
 COPY backend/ ./
 RUN uv sync --no-dev
+
+FROM python:3.15.2-slim AS base
+
+RUN pip install --no-cache-dir uv==0.12.20
+
+WORKDIR /app
+
+COPY --from=build /app /app
 
 ENV PATH="/app/.venv/bin:${PATH}"
 
