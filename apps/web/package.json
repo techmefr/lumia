@@ -23,13 +23,13 @@
 		"@hugeicons/core-free-icons": "^4.4.0",
 		"@lumia/core": "workspace:*",
 		"@lumia/ui": "workspace:*",
-		"bits-ui": "^2.21.0",
+		"bits-ui": "^2.23.0",
 		"clsx": "^2.1.1",
-		"mermaid": "^12.3.0",
+		"mermaid": "^12.4.1",
 		"qrcode": "^1.5.4",
-		"tailwind-merge": "^3.7.1",
-		"tailwind-variants": "^4.0.2",
-		"temporal-polyfill": "^1.0.8"
+		"tailwind-merge": "^3.7.3",
+		"tailwind-variants": "^4.1.0",
+		"temporal-polyfill": "^1.0.9"
 	},
 	"devDependencies": {
 		"@axe-core/playwright": "^4.14.1",
