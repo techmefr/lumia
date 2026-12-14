@@ -13,10 +13,10 @@
 		"check": "svelte-check --tsconfig ./tsconfig.json"
 	},
 	"dependencies": {
-		"@hugeicons/core-free-icons": "^4.4.0",
+		"@hugeicons/core-free-icons": "^4.5.0",
 		"@lumia/core": "workspace:*",
 		"@lumia/ui": "workspace:*",
-		"bits-ui": "^2.23.0",
+		"bits-ui": "^2.24.0",
 		"clsx": "^2.1.1",
 		"tailwind-merge": "^3.7.3",
 		"tailwind-variants": "^4.1.0"
