@@ -23,7 +23,7 @@
 		"@hugeicons/core-free-icons": "^4.5.0",
 		"@lumia/core": "workspace:*",
 		"@lumia/ui": "workspace:*",
-		"bits-ui": "^2.24.0",
+		"bits-ui": "^2.24.1",
 		"clsx": "^2.1.1",
 		"mermaid": "^12.4.1",
 		"qrcode": "^1.5.4",
