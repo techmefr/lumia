@@ -13,7 +13,7 @@
 	"dependencies": {
 		"@hugeicons/core-free-icons": "^4.5.0",
 		"@hugeicons/svelte": "^1.1.6",
-		"bits-ui": "^2.24.0",
+		"bits-ui": "^2.24.1",
 		"clsx": "^2.1.1",
 		"tailwind-merge": "^3.7.3",
 		"tailwind-variants": "^4.1.0",
