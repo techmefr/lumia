@@ -41,16 +41,16 @@ describe('the glare colour', () => {
 	// separate prop and hex has nowhere to put it.
 	it('turns a six-digit hex into rgba at the given opacity', () => {
 		const { overlay } = glare({ glareColor: '#3366cc', glareOpacity: 0.4 });
-		expect(overlay.style.background).toContain('rgba(51, 102, 204, 0.4)');
+		expect(overlay.style.backgroundImage).toContain('rgba(51, 102, 204, 0.4)');
 	});
 
 	it('expands a three-digit hex the same way', () => {
 		const { overlay } = glare({ glareColor: '#36c', glareOpacity: 0.4 });
-		expect(overlay.style.background).toContain('rgba(51, 102, 204, 0.4)');
+		expect(overlay.style.backgroundImage).toContain('rgba(51, 102, 204, 0.4)');
 	});
 
 	it('is white at half opacity by default', () => {
-		expect(glare().overlay.style.background).toContain('rgba(255, 255, 255, 0.5)');
+		expect(glare().overlay.style.backgroundImage).toContain('rgba(255, 255, 255, 0.5)');
 	});
 
 	// Anything that is not a hex triple goes through untouched for css to resolve — a theme token,
@@ -60,11 +60,12 @@ describe('the glare colour', () => {
 	// identical branch.
 	it('passes a non-hex colour straight through', () => {
 		const { overlay } = glare({ glareColor: 'rebeccapurple' });
-		expect(overlay.style.background).toContain('rebeccapurple');
+		expect(overlay.style.backgroundImage).toContain('rebeccapurple');
 	});
 
 	it('uses the angle it was given', () => {
-		expect(glare({ glareAngle: 30 }).overlay.style.background).toContain('linear-gradient(30deg');
+		const { overlay } = glare({ glareAngle: 30 });
+		expect(overlay.style.backgroundImage).toContain('linear-gradient(30deg');
 	});
 
 	it('uses the size it was given, on both axes', () => {
@@ -95,7 +96,8 @@ describe('the sweep', () => {
 	it('animates the sweep over the duration it was given', async () => {
 		const view = glare({ transitionDuration: 900 });
 		await view.enter();
-		expect(view.overlay.style.transition).toBe('900ms ease');
+		expect(view.overlay.style.transitionDuration).toBe('900ms');
+		expect(view.overlay.style.transitionTimingFunction).toBe('ease');
 	});
 
 	// playOnce snaps back instead of sweeping in reverse: the return sweep reads as a second
