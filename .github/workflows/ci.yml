@@ -152,6 +152,7 @@ jobs:
       # guess about which database the run used. Throwaway credentials for a throwaway container.
       DATABASE_URL: postgresql+asyncpg://lumia:lumia@localhost:55432/lumia_test
       REDIS_URL: redis://localhost:6379/1
+      UV_PYTHON: "3.15"
 
     defaults:
       run:
@@ -209,6 +210,7 @@ jobs:
     env:
       DATABASE_URL: postgresql+asyncpg://lumia:lumia@localhost:55433/lumia_fresh
       REDIS_URL: redis://localhost:6379/1
+      UV_PYTHON: "3.15"
       JWT_SECRET: ci-jwt-secret-at-least-32-bytes-long
       SECRET_ENCRYPTION_KEY: LcYOJkf45vBbcjn7M8_S69E2pQfd_Qv8GNOW2_HkJpk=
       SMTP_HOST: localhost
