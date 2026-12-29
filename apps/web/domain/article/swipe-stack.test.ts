@@ -405,7 +405,9 @@ describe('scrolling the text rather than swiping the card', () => {
 
 		await dragFrom(view.scroll()!, [100, 300], [100, 60]);
 
-		expect(view.card()?.getAttribute('style')).toContain('translate(0px, 0px)');
+		expect((view.card() as HTMLElement).style.transform).toMatch(
+			/^translate\(0px(, 0px)?\) rotate\(0deg\)$/
+		);
 	});
 
 	it('still likes on a horizontal drag that starts inside the text', async () => {
