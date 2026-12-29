@@ -9,8 +9,9 @@ shell serves the static build of apps/web.
     pnpm --filter mobile ios
 
 Both build apps/web in mobile mode (its CSP then allows requests to any http(s) instance), sync the
-native projects and open Android Studio or Xcode. Android needs the Android SDK, iOS needs macOS and
-Xcode.
+native projects and open Android Studio or Xcode. Android needs Android Studio 2026.1.4 or newer, the
+Android SDK 37 and JDK 21, iOS needs macOS and Xcode 27 or newer. The app runs on Android 8 (API 26)
+and iOS 16 or newer.
 
 ## Instance
 
